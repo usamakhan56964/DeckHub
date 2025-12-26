@@ -1,0 +1,145 @@
+/* ===============================
+   PAGE LAYOUT
+================================ */
+
+.leaderboard-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+/* ===============================
+   TITLE
+================================ */
+
+.leaderboard-page h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+  color: #0f172a;
+}
+
+/* ===============================
+   TABLE CONTAINER
+================================ */
+
+.leaderboard-page table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow:
+    0 18px 45px rgba(15, 23, 42, 0.08),
+    0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+/* ===============================
+   TABLE HEADER
+================================ */
+
+.leaderboard-page thead {
+  background: linear-gradient(180deg, #f8fafc, #f1f5f9);
+}
+
+.leaderboard-page th {
+  padding: 1.2rem 1rem;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #475569;
+}
+
+/* ===============================
+   TABLE ROWS
+================================ */
+
+.leaderboard-page tbody tr {
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.leaderboard-page tbody tr:hover {
+  background: #f8fafc;
+  transform: scale(1.01);
+}
+
+/* ===============================
+   TABLE CELLS
+================================ */
+
+.leaderboard-page td {
+  padding: 1.1rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+  color: #0f172a;
+}
+
+/* Remove last border */
+.leaderboard-page tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===============================
+   RANK COLUMN
+================================ */
+
+.leaderboard-page td:first-child {
+  font-weight: 800;
+  color: #6366f1;
+}
+
+/* ===============================
+   TOP 3 RANK STYLES
+================================ */
+
+.leaderboard-page tbody tr:nth-child(1) td:first-child {
+  color: #f59e0b;
+}
+
+.leaderboard-page tbody tr:nth-child(2) td:first-child {
+  color: #94a3b8;
+}
+
+.leaderboard-page tbody tr:nth-child(3) td:first-child {
+  color: #d97706;
+}
+
+/* ===============================
+   CURRENT USER HIGHLIGHT
+================================ */
+
+.highlight {
+  background: linear-gradient(
+    90deg,
+    rgba(99, 102, 241, 0.12),
+    rgba(99, 102, 241, 0.04)
+  );
+  font-weight: 700;
+}
+
+.highlight td {
+  border-bottom-color: rgba(99, 102, 241, 0.3);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .leaderboard-page {
+    padding: 2rem 1.25rem;
+  }
+
+  .leaderboard-page table {
+    font-size: 0.9rem;
+  }
+
+  .leaderboard-page th,
+  .leaderboard-page td {
+    padding: 0.9rem 0.75rem;
+  }
+}

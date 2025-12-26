@@ -1,0 +1,73 @@
+/* ===============================
+   PAGE LAYOUT
+================================ */
+
+.analytics-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+/* ===============================
+   PAGE TITLE
+================================ */
+
+.analytics-page h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+  color: #0f172a;
+}
+
+/* ===============================
+   STATS GRID
+================================ */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Optional enhancement for StatCard */
+.stats-grid > * {
+  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.06),
+    0 6px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stats-grid > *:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 40px rgba(15, 23, 42, 0.12),
+    0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* ===============================
+   CHARTS GRID
+================================ */
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2rem;
+}
+
+/* ===============================
+   CHART CARD STYLE
+   (Applied automatically to chart components)
+================================ */
+
+.charts-grid > * {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 1.75rem;
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.08),
+    0 8px 20px rgba(15, 23, 42, 0.05);
+  transition: transform

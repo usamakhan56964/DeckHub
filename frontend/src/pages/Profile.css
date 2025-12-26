@@ -1,0 +1,144 @@
+/* ===============================
+   PAGE LAYOUT
+================================ */
+
+.profile-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+/* ===============================
+   PAGE TITLE
+================================ */
+
+.profile-page h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+  color: var(--text-primary, #0f172a);
+}
+
+/* ===============================
+   CARD BASE
+================================ */
+
+.card {
+  background: var(--card-bg, #ffffff);
+  padding: 1.75rem 1.75rem;
+  margin-bottom: 1.75rem;
+  border-radius: 18px;
+  box-shadow:
+    0 12px 28px rgba(15, 23, 42, 0.06),
+    0 6px 14px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.08),
+    0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* ===============================
+   CARD TITLES
+================================ */
+
+.card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: var(--text-primary, #0f172a);
+}
+
+/* ===============================
+   INPUT FIELDS
+================================ */
+
+.card input {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  margin-bottom: 0.9rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: var(--input-bg, #ffffff);
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.card button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: #ffffff;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.35);
+}
+
+.card button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ===============================
+   STATS LIST
+================================ */
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: var(--text-secondary, #475569);
+  font-weight: 500;
+}
+
+/* ===============================
+   APPEARANCE CARD
+================================ */
+
+.card:last-of-type button {
+  background: linear-gradient(135deg, #0f172a, #334155);
+}
+
+.card:last-of-type button:hover {
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.35);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 640px) {
+  .profile-page {
+    padding: 2rem 1.25rem;
+  }
+
+  .card {
+    padding: 1.4rem 1.25rem;
+  }
+}

@@ -1,0 +1,62 @@
+.deck-details-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 32px;
+}
+
+.deck-details-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.word-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.word-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.word-form button {
+  grid-column: span 3;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.words-table {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.word-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.word-row.edit input {
+  margin-right: 8px;
+}
+
+.word-actions button {
+  margin-left: 8px;
+}
+
+.word-actions .danger {
+  background: #ef4444;
+  color: white;
+}

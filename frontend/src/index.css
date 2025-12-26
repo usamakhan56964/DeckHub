@@ -1,0 +1,13 @@
+body[data-theme="light"] {
+  --bg: #f7f7f7;
+  --card-bg: #ffffff;
+  color: #000;
+  background: var(--bg);
+}
+
+body[data-theme="dark"] {
+  --bg: #121212;
+  --card-bg: #1e1e1e;
+  color: #fff;
+  background: var(--bg);
+}

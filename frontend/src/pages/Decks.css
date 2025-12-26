@@ -1,0 +1,138 @@
+.decks-page {
+  padding: 2rem;
+}
+
+.decks-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.decks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.deck-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deck-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.deck-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.deck-card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.progress-wrapper {
+  margin-top: 1rem;
+}
+
+.progress-text {
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4f46e5;
+  transition: width 0.3s ease;
+}
+
+.decks-loading,
+.no-decks {
+  padding: 2rem;
+  color: #666;
+}
+
+.decks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.create-deck-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.create-deck-btn:hover {
+  background: #4338ca;
+}
+
+/* Modal */
+.deck-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deck-form {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.deck-form input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.deck-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.deck-form button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.deck-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.edit-deck-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.edit-deck-btn:hover {
+  transform: scale(1.1);
+}

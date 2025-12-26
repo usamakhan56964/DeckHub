@@ -1,0 +1,16 @@
+.stat-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.stat-card h4 {
+  margin-bottom: 6px;
+  color: #666;
+}
+
+.stat-card p {
+  font-size: 1.8rem;
+  font-weight: bold;
+}

@@ -1,0 +1,233 @@
+/* ===============================
+   ROOT CONTAINER
+================================ */
+
+.review-container {
+  min-height: calc(100vh - 80px);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+   STATES
+================================ */
+
+.review-loading,
+.review-empty {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: #64748b;
+}
+
+/* ===============================
+   PROGRESS
+================================ */
+
+.review-progress {
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+
+/* ===============================
+   FLASHCARD
+================================ */
+
+.flashcard {
+  width: 100%;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  border-radius: 28px;
+  padding: 3rem 2.5rem;
+  min-height: 300px;
+  box-shadow:
+    0 20px 40px rgba(15, 23, 42, 0.08),
+    0 10px 20px rgba(15, 23, 42, 0.04);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.flashcard:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 30px 60px rgba(15, 23, 42, 0.12),
+    0 15px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* ===============================
+   FRONT
+================================ */
+
+.card-front h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.pos {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #2563eb;
+}
+
+/* ===============================
+   BACK
+================================ */
+
+.card-back {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-back .definition {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #0f172a;
+  margin-bottom: 1.25rem;
+}
+
+.example {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #64748b;
+  margin-bottom: 1.75rem;
+  max-width: 90%;
+}
+
+/* ===============================
+   PRONUNCIATION BUTTON
+================================ */
+
+.pronounce-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pronounce-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+/* ===============================
+   ACTIONS
+================================ */
+
+.review-actions {
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+
+.review-actions button {
+  flex: 1;
+  padding: 1.2rem;
+  border-radius: 18px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Forgot */
+button.forgot {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+  color: #991b1b;
+}
+
+button.forgot:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(185, 28, 28, 0.25);
+}
+
+/* Remembered */
+button.remembered {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  color: #166534;
+}
+
+button.remembered:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(22, 101, 52, 0.25);
+}
+
+/* ===============================
+   COMPLETION
+================================ */
+
+.review-complete {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.review-complete h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.review-complete p {
+  font-size: 1rem;
+  color: #64748b;
+}
+
+.review-complete button {
+  margin-top: 1.75rem;
+  padding: 0.9rem 1.8rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.review-complete button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(79, 70, 229, 0.35);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 640px) {
+  .flashcard {
+    padding: 2.25rem 1.75rem;
+  }
+
+  .card-front h2 {
+    font-size: 2.4rem;
+  }
+}
